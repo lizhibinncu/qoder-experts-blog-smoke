@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Field Notes icon">
+  <rect width="64" height="64" rx="14" fill="#202124" />
+  <path d="M18 16h18c6.6 0 12 5.4 12 12v20H28c-5.5 0-10-4.5-10-10V16Z" fill="#2a9d8f" />
+  <path d="M28 25h13M28 32h13M28 39h9" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+  <path d="M18 16v22c0 5.5 4.5 10 10 10h20" fill="none" stroke="#ffffff" stroke-opacity=".38" stroke-width="3" />
+</svg>
